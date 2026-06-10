@@ -1,9 +1,13 @@
 import express from "express";
 import { sequelize } from "./db/conexion.js";
 import {Equipo} from "./model/EquipoModel.js";
+import equipoRouter from "./router/EquipoRouter.js"
 
 const app = express();
 const port = 3000;
+
+app.use(express.json());
+app.use("/api", equipoRouter);
 
 
 const main = async () => {
