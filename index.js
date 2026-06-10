@@ -1,5 +1,6 @@
 import express from "express";
 import { sequelize } from "./db/conexion.js";
+import {Equipo} from "./model/EquipoModel.js";
 
 const app = express();
 const port = 3000;
